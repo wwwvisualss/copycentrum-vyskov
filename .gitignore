@@ -1,0 +1,6 @@
+.DS_Store
+.claude/
+archiv-*/
+ukazky/
+obsah-puvodniho-webu.md
+__pycache__/
